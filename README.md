@@ -1,4 +1,6 @@
-# Margin Notes
+# Aporias
+
+Aporias is a collection of short essays about the philosophical questions that come up in everyday life.
 
 [Read the blog](https://aporiasblog.github.io/aporias/) · [Subscribe to the feed](https://aporiasblog.github.io/aporias/feed.xml)
 
@@ -6,21 +8,13 @@ GitHub Pages builds the site with Jekyll whenever you push to `gh-pages`. Each M
 
 ## Write and publish a post
 
-Create a file named `_posts/YYYY-MM-DD-short-title.md` using the publication date. For example, save the following as `_posts/2026-12-27-first-note.md`.
+Use [Welcome](_posts/2026-12-27-welcome.md) as a guide. Create a file named `_posts/YYYY-MM-DD-short-title.md` using the publication date. Give it a title, a short description for search results and link previews, and your text.
 
-```markdown
----
-title: "First note"
----
-
-I’m starting this notebook with a question I want to come back to.
-```
-
-From the blog folder, run these commands with your post’s filename.
+From the blog folder, replace the filename and title below with those of your new post.
 
 ```sh
-git add _posts/2026-12-27-first-note.md
-git commit -m "Publish First note"
+git add _posts/YYYY-MM-DD-short-title.md
+git commit -m "Publish Short title"
 git push
 ```
 
@@ -33,7 +27,6 @@ Check the [deployment status](https://github.com/aporiasblog/aporias/actions) if
 - Edit the title and description in [`_config.yml`](_config.yml). The `baseurl` setting keeps links under `/aporias/`.
 - Introduce yourself in [`about.md`](about.md).
 - Adjust colors, type, and spacing in [`assets/style.css`](assets/style.css).
-- Edit or remove the three sample posts in [`_posts/`](_posts/).
 
 Stage the files you changed with `git add`, then commit and push as above.
 

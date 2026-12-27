@@ -1,11 +1,14 @@
 ---
 layout: default
 title: About
+description: What the name Aporias means and why each essay begins with a moment of doubt.
 permalink: /about/
 ---
 
-# About
+# About {{ site.title }}
 
-A margin is a good place for a thought that hasn't quite grown into an essay. This notebook makes a little room for those thoughts, especially the ones that start with a book, a tool, or a curious corner of the web.
+An *aporia* is a moment of puzzlement. You’ve thought a question through and can still make a good case for two answers that contradict each other.
 
-Browse [the entries]({{ '/' | relative_url }}) by date, or subscribe to [the feed]({{ '/feed.xml' | relative_url }}) in your favorite reader.
+The essays here start with those moments in everyday life. What do we owe a friend who asks for an honest opinion? When does a change of mind become a broken promise?
+
+Start with [Welcome]({{ '/writing/welcome/' | relative_url }}) or [subscribe to the feed]({{ '/feed.xml' | relative_url }}).
