@@ -1,0 +1,19 @@
+title: Margin Notes
+description: Short essays on books, tools, and the quieter corners of the web.
+url: "https://aporiasblog.github.io"
+baseurl: "/aporias"
+lang: en
+permalink: /writing/:title/
+plugins:
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
